@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gorgi Kakasevski — Software Engineer</title>
+  <meta name="description" content="Personal site of Gorgi Kakasevski — software engineer building tools, data systems and web products." />
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gorgi Kakasevski — Software Engineer" />
+  <meta property="og:description" content="Software engineer building tools, data systems and web products." />
+  <meta property="og:url" content="https://kakasevski.com/" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Gorgi Kakasevski — home">
+        <span class="brand-mark" aria-hidden="true">GK</span>
+        <span class="brand-text">kakasevski<span class="brand-dot">.com</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+              <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+              <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <p class="eyebrow">Software engineer</p>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Gorgi Kakasevski</span>.
+        </h1>
+        <p class="hero-lead">
+          I build tools, data pipelines and web products — mostly with TypeScript,
+          Python and a healthy respect for boring, reliable infrastructure.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title"><span class="section-index">01</span> About</h2>
+        <div class="prose reveal">
+          <!-- TODO: replace this placeholder bio with your own words. -->
+          <p>
+            I'm a software engineer based in Skopje, North Macedonia. I like problems
+            where the answer is a working system rather than a slide deck: scrapers that
+            keep running, dashboards people actually open, and interfaces that stay out
+            of the way.
+          </p>
+          <p>
+            Over the last few years I've worked across the stack — from batch jobs and
+            data collection to front-end tooling and developer experience. When I'm not
+            at a keyboard I'm probably reading, cycling, or rebuilding something that
+            already worked fine.
+          </p>
+        </div>
+        <ul class="tag-list reveal">
+          <li>TypeScript</li>
+          <li>Python</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+          <li>CI/CD</li>
+          <li>Data pipelines</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <h2 class="section-title"><span class="section-index">02</span> Selected work</h2>
+        <div class="cards">
+          <!-- TODO: swap these three cards for real projects, links and descriptions. -->
+          <article class="card reveal">
+            <h3 class="card-title">Project One</h3>
+            <p class="card-text">
+              A short, concrete description of what the project does and why it
+              mattered. Mention the interesting constraint.
+            </p>
+            <ul class="card-tags">
+              <li>TypeScript</li>
+              <li>Node.js</li>
+            </ul>
+            <a class="card-link" href="https://github.com/gkakasevski" target="_blank" rel="noopener">View source →</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card-title">Project Two</h3>
+            <p class="card-text">
+              A short, concrete description of what the project does and why it
+              mattered. Mention the interesting constraint.
+            </p>
+            <ul class="card-tags">
+              <li>Python</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <a class="card-link" href="https://github.com/gkakasevski" target="_blank" rel="noopener">View source →</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card-title">Project Three</h3>
+            <p class="card-text">
+              A short, concrete description of what the project does and why it
+              mattered. Mention the interesting constraint.
+            </p>
+            <ul class="card-tags">
+              <li>React</li>
+              <li>Docker</li>
+            </ul>
+            <a class="card-link" href="https://github.com/gkakasevski" target="_blank" rel="noopener">View source →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <h2 class="section-title"><span class="section-index">03</span> Contact</h2>
+        <p class="contact-lead reveal">
+          Open to interesting problems, collaborations and the occasional
+          well-argued code review.
+        </p>
+        <div class="contact-links reveal">
+          <!-- TODO: update the email address to your real one. -->
+          <a class="btn btn-primary" href="mailto:hello@kakasevski.com">hello@kakasevski.com</a>
+          <a class="btn btn-ghost" href="https://github.com/gkakasevski" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/gkakasevski/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Gorgi Kakasevski</p>
+      <p class="footer-note">Built by hand. No trackers, no cookies.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

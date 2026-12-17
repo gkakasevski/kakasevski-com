@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Not found — kakasevski.com</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+    .notfound {
+      display: grid;
+      place-items: center;
+      min-height: 100svh;
+      padding: 2rem;
+      text-align: center;
+    }
+    .notfound-code {
+      font-family: var(--mono);
+      font-size: clamp(4rem, 18vw, 8rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+    }
+    .notfound p {
+      margin: 1rem 0 2rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="notfound">
+    <div>
+      <div class="notfound-code">404</div>
+      <p>That page doesn't exist — or it moved and didn't leave a note.</p>
+      <a class="btn btn-primary" href="/">Back home</a>
+    </div>
+  </main>
+</body>
+</html>
