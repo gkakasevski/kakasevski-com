@@ -5,6 +5,9 @@
   var root = document.documentElement;
   var STORAGE_KEY = "theme";
 
+  // Enables JS-only styles (scroll reveal). Content stays visible without JS.
+  root.classList.add("js");
+
   /* ----------------------------- theme ----------------------------- */
 
   function storedTheme() {
